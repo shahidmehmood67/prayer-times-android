@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2013-2023 Metin Kale
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources translatable="false">
+
+    <string-array name="soundPicker">
+        <item>@string/filePicker</item>
+        <item>@string/soundPicker</item>
+    </string-array>
+    
+    <string-array name="adjMethod">
+        <item>@string/noAdjustment</item>
+        <item>@string/adjAngle</item>
+        <item>@string/adjTime</item>
+        <item>@string/adjMidnight</item>
+    </string-array>
+
+    <string-array name="juristicMethod">
+        <item>@string/juristicShafi</item>
+        <item>@string/juristicHanafi</item>
+    </string-array>
+    <string-array name="addFromCSV">
+        <item>@string/csvFromFile</item>
+        <item>@string/csvFromURL</item>
+    </string-array>
+
+    <string-array name="calculationMethodsShort">
+        <item>MWL</item>
+        <item>ISNA</item>
+        <item>Egypt</item>
+        <item>Makkah</item>
+        <item>Karachi</item>
+        <item>UOIF</item>
+        <item>Tehran</item>
+        <item>Jafari</item>
+        <item>@string/customCalc</item>
+    </string-array>
+
+    <string-array name="calculationMethods">
+        <item>Muslim World League</item>
+        <item>Islamic Society of North America</item>
+        <item>Egyptian General Authority of Survey</item>
+        <item>Umm al-Qura University, Makkah</item>
+        <item>University of Islamic Sciences, Karachi</item>
+        <item>Union des organisations islamiques de France</item>
+        <item>Institute of Geophysics, University of Tehran</item>
+        <item>Shia Ithna Ashari, Leva Research Institute, Qum</item>
+        <item>@string/customCalc</item>
+    </string-array>
+
+
+    <string-array name="calculationMethodsDesc">
+        <item>Europe, Far East, parts of US</item>
+        <item>North America (US and Canada)</item>
+        <item>Africa, Syria, Lebanon, Malaysia</item>
+        <item>Arabian Peninsula</item>
+        <item>Pakistan, Afganistan, Bangladesh, India</item>
+        <item>France</item>
+        <item>Iran, Some Shia communities</item>
+        <item>Some Shia communities worldwide</item>
+        <item>@string/customCalcDesc</item>
+    </string-array>
+
+
+</resources>

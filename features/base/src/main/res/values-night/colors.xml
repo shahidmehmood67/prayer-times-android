@@ -1,0 +1,36 @@
+<!--
+  ~ Copyright (c) 2013-2023 Metin Kale
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources>
+
+    <color name="colorPrimaryDark">#263f4a</color>
+    <color name="colorPrimary">#4a768a</color>
+    <color name="accent">#5a7b8a</color>
+    <color name="colorPrimaryLight">#6b7f8a</color>
+
+    <color name="background20pTrans">#33000000</color>
+    <color name="background">#1E1E1E</color>
+    <color name="backgroundSecondary">#1A1A1A</color>
+    <color name="divider">#424242</color>
+    <color name="foregroundSecondary">#8A8A8A</color>
+    <color name="foreground">#DEDEDE</color>
+    <color name="foreground20pTrans">#33FFFFFF</color>
+
+    <color name="alert">#8a5e4a</color>
+    <color name="transparent">#00000000</color>
+
+
+</resources>
